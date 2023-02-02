@@ -32,7 +32,7 @@ Set the environment variables for `MAVEN_HOME` to `C:\Program Files\apache-maven
 
 #### Node.js Installation
 
-Add the environment variables in Path to C:\Program Files\nodejs\.
+Add the environment variables in Path to `C:\Program Files\nodejs\`
 
 Downgrade to the correct npm version: `npm install -g npm@8.15.0`
 
