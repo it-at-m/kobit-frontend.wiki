@@ -28,7 +28,7 @@ Maven Apache Version: 3.8.1
 
 #### Maven Installation
 
-Set the environment variables for MAVEN_HOME to C:\Program Files\apache-maven-3.8.1
+Set the environment variables for `MAVEN_HOME` to `C:\Program Files\apache-maven-3.8.1`
 
 #### Node.js Installation
 
