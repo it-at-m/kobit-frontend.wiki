@@ -21,3 +21,11 @@ Java Version JDK: 11.0.10
 Springboot Version: 2.7.5
 
 Maven Apache Version: 3.8.1
+
+### Requirements Installation
+
+#### Node.js Installation
+
+Add the environment variables in Path to C:\Program Files\nodejs\.
+
+Downgrade to the correct npm version: `npm install -g npm@8.15.0`
