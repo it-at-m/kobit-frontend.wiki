@@ -1,6 +1,4 @@
-### Rules When the Using the Repositories
-
-#### Branching Rules
+### Branching Rules
 
 ##### master is the main branch
 * No one is allowed to push on it
@@ -23,7 +21,7 @@
 * hotfix branches follow the same naming scheme as feature and bug branches
 
 
-#### Merge Rules
+### Merge Rules
 
 1. Code review by at least 1 other developer
 2. Successful tests
