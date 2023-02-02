@@ -78,9 +78,9 @@ Customize configuration
 * release-branches are used to generate a version history
 
 ##### Development branches
-there are 2 different development tags: feature or bug - depending on the ticket
-name follows the rule: feature|bug/KOB-TicketNumber_TicketDescription
-after completion the branches are merged with a MR to the master
+* there are 2 different development tags: feature or bug - depending on the ticket
+* name follows the rule: feature|bug/KOB-TicketNumber_TicketDescription
+* after completion the branches are merged with a MR to the master
 
 ##### Hotfixes
 * if it is necessary to create a system critical fix this type will be used
@@ -89,7 +89,7 @@ after completion the branches are merged with a MR to the master
 
 #### Merge Rules
 
-Code review by at least 1 other developer
-Successful tests
-No merge conflicts
-Technical review by at least 1 other developer --> If it happens that only one developer is present, then merge can also be performed without code and technical review. In this case, the critical eye of the request creator is appealed to.
+1. Code review by at least 1 other developer
+2. Successful tests
+3. No merge conflicts
+4. Technical review by at least 1 other developer --> If it happens that only one developer is present, then merge can also be performed without code and technical review. In this case, the critical eye of the request creator is appealed to.
