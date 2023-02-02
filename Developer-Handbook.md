@@ -24,7 +24,7 @@ Springboot Version: 2.7.5
 
 Maven Apache Version: 3.8.1
 
-### Requirements Installation
+### Installation
 
 #### Node.js Installation
 
