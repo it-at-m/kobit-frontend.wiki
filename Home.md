@@ -6,7 +6,7 @@ Here you will be able to find the Frontend Developer Handbook which includes a s
 
 The frontend documentation can be found in the [backend repository](https://github.com/it-at-m/kobit-backend/wiki/Home).
 
-### Distribution of Gitlab Repositories
+### Distribution of Github Repositories
 
 The backend repository can be found at [kobit-backend](https://github.com/it-at-m/kobit-backend/wiki/Home).
 
