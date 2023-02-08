@@ -36,7 +36,7 @@ Add the Spring profile `-Dspring.profiles.active=local` with Modify Options and 
 
 Set the working directory to the entire frontend: `C:\user\your_username\projects\kobit\kobit-frontend`
 
-Finally add the following Enviornment variables:
+Finally add the following Environment variables:
 
 `BACKEND_URI_PREDICATE=/api/kobit-backend-service/**;`
 
