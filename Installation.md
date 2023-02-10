@@ -4,6 +4,8 @@ Set the environment variables for `MAVEN_HOME` to `C:\Program Files\apache-maven
 
 ![image](https://user-images.githubusercontent.com/53316058/216993641-0e07e3d5-3bb7-465b-851f-3decfc97d169.png)
 
+Go into the root part of the project and install the dependencies via `mvn install`.
+
 ### Node.js Installation
 
 Add the environment variables in Path to `C:\Program Files\nodejs\`
