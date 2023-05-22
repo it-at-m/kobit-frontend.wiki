@@ -40,6 +40,8 @@ Set the working directory to the entire frontend: `C:\user\your_username\project
 
 Finally add the following environment variables:
 
+For SSO:
+
 `BACKEND_URI_PREDICATE=/api/kobit-backend-service/**;`
 
 `BACKEND_URI_REWRITE_PATH=/api/kobit-backend-service/(?<urlsegments>.*), /$\{urlsegments};`
@@ -52,8 +54,24 @@ Finally add the following environment variables:
 
 `SSO_URI=YOUR_SSO_URI;`
 
-`REALM=YOUR_REALM`
+`REALM=YOUR_REALM;`
 
+
+For Database:
+
+`DATABASE_ADDRESS=YOUR_DATABASE_ADDRESS;`
+
+`DATABASE_USERNAME=YOUR_DATABASE_USERNAME;`
+
+For AWS S3 Bucket:
+
+`AWS_S3_BUCKET_NAME=YOUR_AWS_S3_BUCKET_NAME;`
+
+`AWS_S3_ACCESS_KEY=YOUR_AWS_S3_ACCESS_KEY;`
+
+`AWS_S3_SECRET_KEY=YOUR_AWS_S3_SECRET_KEY;`
+
+`AWS_S3_HOSTNAME=YOUR_AWS_S3_HOSTNAME;`
 
 ### Frontend Vue.js Kickstarter-GUI
 
