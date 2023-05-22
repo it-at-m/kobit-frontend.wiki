@@ -21,7 +21,7 @@ The frontend repository can be found at [kobit-frontend](https://github.com/it-a
 
 <img src="https://user-images.githubusercontent.com/53316058/216995779-d246b9ee-69f7-4caf-950e-4de3773b8b3d.PNG" width="150" align="right">
 
-Willkommen im KoBIT Frontend-Dokumentations-Wiki. Dieses Handbuch richtet sich an Programmierer, die KoBIT Frontend anpassen oder erweitern möchten. Von Programmierern, die KoBIT Frontend erweitern oder anpassen wollen, wird erwartet, dass sie das JavaScript-Framework Vue.js sowie TypeScript und objektorientierte Designprinzipien kennen und verstehen. Darüber hinaus sollten sie ein Verständnis für das Java SpringBoot API Gateway haben.
+Willkommen im KoBIT Frontend-Dokumentations-Wiki. Dieses Handbuch richtet sich an Programmierer, die das KoBIT Frontend anpassen oder erweitern möchten. Von Programmierern, die das KoBIT Frontend erweitern oder anpassen wollen, wird erwartet, dass sie das JavaScript-Framework Vue.js sowie TypeScript und objektorientierte Designprinzipien kennen und verstehen. Darüber hinaus sollten sie ein Verständnis für das Java SpringBoot API Gateway haben.
 
 Hier finden Sie das Frontend Developer Handbook, das eine Schritt-für-Schritt-Installationsanleitung enthält, um mit VueJs und den Abhängigkeiten des Projekts zu beginnen.
 
