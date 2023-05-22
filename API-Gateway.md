@@ -1,4 +1,4 @@
-### About
+### About (English)
 The API Gateway is designed to integrate with the Spring-Boot framework in the [kobit-backend](https://github.com/it-at-m/kobit-backend). Resources such as an SSO Keycloak, Backend URI, Database Connection, and AWS S3 Bucket can be managaed in the main [resources](https://github.com/it-at-m/kobit-frontend/tree/dev/apigateway/src/main/resources) folder of the API Gateway.
 
 ### Resource Variables
@@ -18,7 +18,7 @@ Aws:
 
 <hr />
 
-### Über
+### Über (Deutsch)
 Das API-Gateway ist für die Integration mit dem Spring-Boot-Framework im [kobit-backend](https://github.com/it-at-m/kobit-backend) konzipiert. Ressourcen wie SSO Keycloak, Backend URI, Datenbankverbindung und AWS S3 Bucket können im Hauptordner [resources](https://github.com/it-at-m/kobit-frontend/tree/dev/apigateway/src/main/resources) des API Gateways verwaltet werden.
 
 ### Ressourcen-Variablen
