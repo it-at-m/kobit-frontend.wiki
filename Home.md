@@ -23,7 +23,7 @@ The frontend repository can be found at [kobit-frontend](https://github.com/it-a
 
 Herzlich willkommen im KoBIT Frontend-Dokumentations-Wiki. Dieses Handbuch ist für Programmierer konzipiert, die Interesse daran haben, das KoBIT Frontend zu erweitern oder anzupassen. Es wird vorausgesetzt, dass diese mit dem JavaScript-Framework Vue.js, TypeScript und objektorientierten Designprinzipien vertraut sind und diese verstehen. Zusätzlich sollten sie ein fundiertes Verständnis des Java Spring Boot API Gateway besitzen.
 
-Hier finden Sie das Frontend Developer Handbook, das eine Schritt-für-Schritt-Installationsanleitung enthält, um mit VueJs und den Abhängigkeiten des Projekts zu beginnen.
+Hier präsentieren wir Ihnen das Handbuch für Frontend-Entwickler, welches eine detaillierte Schritt-für-Schritt-Installationsanleitung bietet, um den Einstieg in VueJs und die Abhängigkeiten des Projekts zu erleichtern.
 
 Die Backend-Dokumentation ist im [Backend-Repository](https://github.com/it-at-m/kobit-backend/wiki/Home) zu finden.
 
