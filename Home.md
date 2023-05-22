@@ -1,4 +1,4 @@
-### Introduction (English)
+### Introduction (EN)
 
 <img src="https://user-images.githubusercontent.com/53316058/216995779-d246b9ee-69f7-4caf-950e-4de3773b8b3d.PNG" width="150" align="right">
 
@@ -17,7 +17,7 @@ The frontend repository can be found at [kobit-frontend](https://github.com/it-a
 <hr />
 
 
-### Einführung (Deutsch)
+### Einführung (DE)
 
 <img src="https://user-images.githubusercontent.com/53316058/216995779-d246b9ee-69f7-4caf-950e-4de3773b8b3d.PNG" width="150" align="right">
 
